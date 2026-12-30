@@ -1,0 +1,30 @@
+# dhammakaya-chinese
+
+Skill สำหรับ Claude ใช้แปลและตรวจภาษาจีนให้ตรงกับศัพท์และสำนวนของวัดพระธรรมกาย (法身寺)
+
+> **สถานะ: ฉบับร่าง** รวบรวมจากหนังสือจีนที่วัดเผยแพร่ ยังไม่ใช่ประกาศศัพท์ทางการของวัด ศัพท์ที่มีแหล่งเป็น `C` และ `D` ในคลังศัพท์ยังรอผู้รู้ตรวจ
+
+## ติดตั้ง (Claude Code)
+
+```bash
+git clone https://github.com/thiravadhano/dhammakaya_chinese.git ~/.claude/skills/dhammakaya-chinese
+```
+
+อัปเดต:
+
+```bash
+git -C ~/.claude/skills/dhammakaya-chinese pull
+```
+
+## วิธีใช้
+
+สั่งงานตามปกติ เช่น "แปลโพสต์งานกฐินนี้เป็นจีนตัวย่อ" หรือพิมพ์ `/dhammakaya-chinese` ตามด้วยงาน
+
+## ในนี้มีอะไร
+
+- `SKILL.md` ขั้นตอนและกฎหลัก
+- `references/glossary.tsv` คลังศัพท์ไทย–จีนย่อ–จีนเต็ม พร้อมที่มา
+- `references/style.md` คู่มือสำนวนตามประเภทงาน
+- `scripts/check_terms.py` ตัวตรวจคำที่ควรเลี่ยง (ต้องมี Python 3)
+
+งานที่จะเผยแพร่ควรให้ผู้รู้ภาษาจีนอ่านทวนทุกครั้ง
