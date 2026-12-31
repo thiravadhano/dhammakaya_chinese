@@ -8,7 +8,7 @@
 |---|---|
 | Claude (เว็บ/แอป) | `dhammakaya-chinese.zip` |
 | ChatGPT Business, Enterprise, Healthcare, Edu | `dhammakaya-chinese.zip` |
-| ChatGPT ส่วนตัว (Free, Go, Plus, Pro) | `instructions.md`, `glossary.md`, `style.md` |
+| ChatGPT ส่วนตัว (Free, Go, Plus, Pro) | `instructions.md`, `glossary.md`, `style.md`, `dhamma-lists.md` |
 | Gemini (เว็บ หรือแอปบน Mac) | แตก `dhammakaya-chinese.zip` แล้วใช้โฟลเดอร์ข้างใน |
 | AI อื่น หรือใช้ครั้งเดียว | `all-in-one.md` |
 | Claude Code | ดู [README](README.md) |
@@ -42,7 +42,7 @@
 
 1. สร้าง Project ใหม่ ชื่อ เช่น "แปลจีน วัดพระธรรมกาย"
 2. วางเนื้อหาทั้งหมดของ `instructions.md` ในช่องคำสั่งของ Project
-3. เพิ่ม `glossary.md` และ `style.md` เป็นไฟล์ของ Project
+3. เพิ่ม `glossary.md`, `style.md` และ `dhamma-lists.md` เป็นไฟล์ของ Project
 4. แปลงานในแชตที่อยู่ใน Project นั้นเท่านั้น
 
 [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [การปิด Custom GPT](https://help.openai.com/en/articles/8554397-creating-a-gpt)
@@ -54,13 +54,13 @@
 1. แตก `dhammakaya-chinese.zip` จะได้โฟลเดอร์ `dhammakaya-chinese` **อย่าเปลี่ยนชื่อโฟลเดอร์**
 2. ใน Gemini บนเว็บหรือแอปบน Mac เปิด **Customize** > **Skills** > **Create** แล้วเลือกอัปโหลดโฟลเดอร์นั้น
    - ถ้ารับเฉพาะ `SKILL.md`: อัปโหลดไฟล์นั้นก่อน แล้วใช้ **More options** > **Replace skill** เพื่ออัปโหลดทั้งโฟลเดอร์ ไม่อย่างนั้นจะไม่มีคลังศัพท์
-3. ถ้าบัญชียังไม่มี Skills แต่ยังมี Gems: สร้าง Gem วาง `instructions.md` ในช่องคำสั่ง แล้วเพิ่ม `glossary.md` กับ `style.md` ใน Knowledge
+3. ถ้าบัญชียังไม่มี Skills แต่ยังมี Gems: สร้าง Gem วาง `instructions.md` ในช่องคำสั่ง แล้วเพิ่ม `glossary.md`, `style.md` และ `dhamma-lists.md` ใน Knowledge
 
 [การเปลี่ยนจาก Gem เป็น skill](https://support.google.com/gemini/answer/18560919?hl=en)
 
 ## AI อื่น หรือใช้ครั้งเดียว
 
-แนบ `all-in-one.md` ในแชต แล้วสั่งว่า
+แนบ `all-in-one.md` ในแชต (งานธรรมะเป็นหมวดให้แนบ `dhamma-lists.md` เพิ่ม) แล้วสั่งว่า
 
 > ทำตามคำสั่งในไฟล์ที่แนบ แปลข้อความนี้เป็นจีนตัวย่อ:
 

@@ -51,7 +51,7 @@ def main():
                 if a != b:
                     simp.add(a)
                     trad.add(b)
-    simp, trad = simp - trad - {"回"}, trad - simp  # 回 ใช้ในตัวเต็มด้วย (回來)
+    simp, trad = simp - trad - set("回后周舍尸划"), trad - simp  # ใช้ในตัวเต็มด้วย เช่น 回來 王后 周圍 舍利
     s, t = sorted(set(text) & simp), sorted(set(text) & trad)
     is_trad = sum(c in trad for c in text) > sum(c in simp for c in text)
 
